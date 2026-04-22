@@ -30,7 +30,7 @@ Example (plain text)
 - stage_name: sanitize_network
 - status: success
 - outputs: ["00_Binary/derived/network_clean.gpkg"]
-- sanity_metrics: {"feature_count": 12453, "crs": "EPSG:25832"}
+- sanity_metrics: {"feature_count": 12453, "crs": "EPSG:25833"}
 - next_expected_input: "00_Binary/derived/network_clean.gpkg"
 - notes_for_user_validation: "Confirm major roads are preserved and pedestrian-only paths were filtered as intended."
 
